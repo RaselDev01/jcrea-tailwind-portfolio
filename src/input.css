@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+
+@theme {
+  --font-raleway: "Raleway", sans-serif;
+  --font-urbanist: "Urbanist", sans-serif;
+  --font-playfair: "Playfair", serif;
+  --color-navC: #171717;
+  --color-headC: #fd853a;
+  --color-siconC: #1d2939;
+  --color-btnC: #25282b;
+  --color-workC: #344054;
+  --color-workDC: #98A2B3;
+
+}
+
+@utility container {
+  margin: auto;
+  max-width: 1320px;
+}
+
+@layer base {
+  body {
+    @apply bg-[#ffffff];
+  }
+}
+
+@layer components {
+  .menu_item {
+    @apply text-white text-lg font-semibold hover:bg-headC rounded-[45px] py-3 px-10 transition duration-300;
+  }
+  .service_icon {
+    @apply text-3xl rounded-[50%] bg-headC text-white px-[50px] py-[30px];
+  }
+}
+.icon i::before {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.main_service:hover {
+  background-color: var(--color-headC);
+  transition: all 0.3s ease-in-out;
+}
+.main_service:hover .service_icon {
+  background-color: var(--color-siconC);
+  transition: all 0.3s ease-in-out;
+}
+.main_service img {
+  transform: scale(0.9);
+  transition: all 0.3s ease-in-out;
+}
+.main_service:hover img {
+  transform: scale(1);
+  transition: all 0.3s ease-in-out;
+}
